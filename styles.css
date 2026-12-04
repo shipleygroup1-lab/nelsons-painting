@@ -106,6 +106,52 @@ footer{background:var(--navy-dark);color:#fff;padding:22px 0}
 #book-form{background:var(--light)}
 @media(max-width:900px){.book-steps{grid-template-columns:1fr}.book-hero h1{font-size:2rem}}
 
+/* Trust bar (hidden in index.html until facts are confirmed) */
+.trust{background:var(--navy);color:#fff;padding:14px 0}
+.trust-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.trust-row div{font-family:'Oswald';text-transform:uppercase;font-size:.9rem;display:flex;align-items:center;gap:8px}
+.trust-row span{font-size:1.3rem}
+.trust-row a{color:var(--orange)}
+
+/* Prep steps (hidden in index.html until Nelson confirms his steps) */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.steps li{border-left:4px solid var(--orange);background:var(--light);padding:14px;border-radius:3px;font-size:.92rem}
+.steps b{display:block;font-family:'Oswald';text-transform:uppercase;color:var(--navy);font-size:1.05rem}
+
+/* Text-a-photo estimate */
+#photo-estimate{background:var(--light)}
+.photo-box{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
+.photo-box h2{font-size:2.4rem;color:var(--navy);line-height:1;margin-bottom:10px}
+.photo-box p{color:var(--muted)}
+.photo-tips{margin:14px 0 0 20px;display:grid;gap:8px}
+.photo-tips b{color:var(--navy)}
+.photo-cta{text-align:center;background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:24px 18px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.photo-cta small{display:block;margin-top:12px;color:var(--muted);font-size:.85rem}
+.photo-cta small a{color:var(--navy);font-weight:600;text-decoration:underline}
+
+/* FAQ */
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{border:1px solid #e2e8f0;border-radius:4px;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.faq summary{cursor:pointer;padding:14px 16px;font-family:'Oswald';text-transform:uppercase;color:var(--navy);font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--orange-deep);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 16px 14px;color:var(--muted)}
+.faq details a{color:var(--navy);font-weight:600;text-decoration:underline}
+
+/* Towns served (hidden in index.html until Nelson confirms the list) */
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.towns li{background:var(--light);border-left:4px solid var(--orange);padding:8px 14px;font-family:'Oswald';text-transform:uppercase;color:var(--navy)}
+
+@media(max-width:900px){
+  .steps{grid-template-columns:1fr 1fr}
+  .photo-box{grid-template-columns:1fr}
+  .photo-box h2{font-size:1.9rem}
+  .photo-cta .btn{width:100%;justify-content:center}
+  .trust-row{justify-content:center}
+}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
 /* Scroll animations (see reveal.js) */
 .reveal-on [data-reveal]{opacity:0;transform:translateY(36px);transition:opacity .6s ease-out,transform .8s cubic-bezier(.34,1.45,.64,1);will-change:opacity,transform}
 .reveal-on [data-reveal="left"]{transform:translateX(-48px)}

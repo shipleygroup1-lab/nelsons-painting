@@ -1,4 +1,4 @@
-!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <!-- Google tag (Analytics) -->
@@ -12,10 +12,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nelson's Painting | Interior & Exterior Painting, Myrtle Beach SC</title>
 <meta name="description" content="Nelson's Painting: family-owned interior and exterior painting, remodeling and handyman services in Myrtle Beach and the Grand Strand. Call 240-676-5016 for a free estimate.">
+<link rel="canonical" href="https://nelsonspaintingmb.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Kaushan+Script&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 <script>
   // Turn on scroll animations only if supported and the visitor allows motion.
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -24,6 +25,40 @@
   }
 </script>
 <script src="reveal.js?v=2" defer></script>
+<!-- FAQ structured data for Google. Keep in sync with the FAQ section below:
+     if you add, change or remove a question there, do the same here. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What services do you offer?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Interior painting, exterior painting, trim, doors and accent walls, plus remodeling and handyman work."}},
+    {"@type": "Question", "name": "Is the estimate really free?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Estimates are free with no obligation."}},
+    {"@type": "Question", "name": "How do I get an estimate?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Fill out the estimate form, book online, or call 240-676-5016. Nelson will call or text you to set up a visit, then give you a clear, honest price for your project."}},
+    {"@type": "Question", "name": "Can you help me pick colors?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose Color Help when you book and let us know what you are thinking."}},
+    {"@type": "Question", "name": "Do you only paint homes?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. Along with homes, we have painted offices and rental properties."}},
+    {"@type": "Question", "name": "What area do you serve?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Myrtle Beach, North Myrtle Beach, Surfside Beach, Conway, Carolina Forest, Socastee, Murrells Inlet, Pawleys Island, Little River and Longs."}},
+    {"@type": "Question", "name": "Can you give me a price from a photo?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. Text Nelson a few photos and he can give you a rough price before he comes out to see the job."}},
+    {"@type": "Question", "name": "How long have you been painting?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Nelson has 30 years of painting experience."}},
+    {"@type": "Question", "name": "What paint do you use?",
+     "acceptedAnswer": {"@type": "Answer", "text": "We use Sherwin-Williams paint on most jobs."}},
+    {"@type": "Question", "name": "Do you move furniture, or should I?",
+     "acceptedAnswer": {"@type": "Answer", "text": "We move it. We also cover floors, tape off trim and fixtures, and clean up at the end of every day."}},
+    {"@type": "Question", "name": "How do I pay?",
+     "acceptedAnswer": {"@type": "Answer", "text": "A 50% deposit to get on the schedule, and the rest when the job is complete. We take cash or check."}},
+    {"@type": "Question", "name": "Do you paint vacation rentals?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can paint vacation rentals between guest stays."}}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -44,7 +79,7 @@
     <div class="nav">
       <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#services">Services</a>
       <a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="book.html?project=Color%20Help">Color Help</a>
-      <a href="#area">Area Serving</a><a href="#contact">Contact</a><a href="book.html" style="color:var(--orange)">Book Now</a>
+      <a href="#faq">FAQ</a><a href="#area">Area Serving</a><a href="#contact">Contact</a><a href="book.html" style="color:var(--orange)">Book Now</a>
     </div>
   </nav>
 </header>
@@ -63,6 +98,17 @@
       </div>
     </div>
     <div class="hero-img" data-reveal="right" role="img" aria-label="Kids picking paint colors — Same great work, now with a family touch"></div>
+  </div>
+
+  <!-- TODO Nelson (12/4: skipped for now): add "Licensed & Insured", warranty, and Google rating/link
+       to this bar only once Nelson confirms them / has a Google Business Profile. -->
+  <div class="trust" aria-label="Why homeowners trust us">
+    <div class="wrap trust-row">
+      <div><span>📅</span>30 Years of Painting Experience</div>
+      <div><span>🎨</span>We Use Sherwin-Williams Paint</div>
+      <div><span>🧹</span>Full Prep &amp; Daily Cleanup</div>
+      <div><span>💬</span>Text a Photo for a Rough Price</div>
+    </div>
   </div>
 
   <section id="services">
@@ -86,12 +132,16 @@
         <div data-reveal="left"><div class="eyebrow">Our Work</div><h2>Real Projects. Real Results.</h2></div>
         <p data-reveal="right">Take a look at some of the homes and spaces we've had the pleasure of working on.</p>
       </div>
+      <!-- TODO Nelson: PHOTO CAPTIONS. None of these photos say what the job was or where, so no captions yet.
+           For each photo ask Nelson: what was painted (e.g. "Exterior repaint", "Kitchen cabinets") and the town.
+           Then change the label, e.g. <b>Before · Exterior · Conway</b>, and add a <b> label to work1-3.
+           More real job photos (with town) would help too. -->
       <div class="gallery">
-        <div data-reveal="zoom" style="background-image:url('images/before.jpg')"><b>Before</b></div>
-        <div data-reveal="zoom" style="background-image:url('images/after.jpg')"><b>After</b></div>
-        <div data-reveal="zoom" style="background-image:url('images/work1.jpg')"></div>
-        <div data-reveal="zoom" style="background-image:url('images/work2.jpg')"></div>
-        <div data-reveal="zoom" style="background-image:url('images/work3.jpg')"></div>
+        <div data-reveal="zoom" role="img" aria-label="Before photo of a Nelson's Painting project" style="background-image:url('images/before.jpg')"><b>Before</b></div>
+        <div data-reveal="zoom" role="img" aria-label="After photo of the same Nelson's Painting project" style="background-image:url('images/after.jpg')"><b>After</b></div>
+        <div data-reveal="zoom" role="img" aria-label="Nelson's Painting project photo" style="background-image:url('images/work1.jpg')"></div>
+        <div data-reveal="zoom" role="img" aria-label="Nelson's Painting project photo" style="background-image:url('images/work2.jpg')"></div>
+        <div data-reveal="zoom" role="img" aria-label="Nelson's Painting project photo" style="background-image:url('images/work3.jpg')"></div>
       </div>
     </div>
   </section>
@@ -99,6 +149,9 @@
   <section id="reviews">
     <div class="wrap">
       <div class="head"><div data-reveal><div class="eyebrow">What Our Clients Say</div><h2>Real Feedback from Real Customers <span class="stars">★★★★★</span></h2></div></div>
+      <!-- TODO Nelson: REVIEWS. Ask if these two customers are OK being shown as first name + town
+           (e.g. "Maria R., Conway") instead of "Homeowner". Add a "Read our reviews on Google" link
+           here once we have the Google review link. -->
       <div class="reviews">
         <div class="review" data-reveal>
           <div class="ph" style="background-image:url('images/review1.jpg')"></div>
@@ -116,12 +169,111 @@
     </div>
   </section>
 
+  <section id="prep">
+    <div class="wrap">
+      <div class="head"><div data-reveal><div class="eyebrow">Clean, Careful Work</div><h2>How We Prep and Protect Your Home</h2></div></div>
+      <ol class="steps">
+        <li data-reveal><b>Move &amp; cover</b>We move furniture and cover anything that stays in the room.</li>
+        <li data-reveal><b>Protect floors &amp; fixtures</b>Drop cloths on the floors, and tape on trim, outlets and fixtures.</li>
+        <li data-reveal><b>Prep the outside right</b>Pressure wash, scrape loose paint, caulk gaps and prime bare wood. Plants, decks, walkways and cars get covered.</li>
+        <li data-reveal><b>Clean up &amp; walk through</b>We clean up at the end of every day and do a final walk-through with you.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="photo-estimate">
+    <div class="wrap photo-box">
+      <div data-reveal="left">
+        <div class="eyebrow">Quick &amp; Easy</div>
+        <h2>Text Us a Photo for a Free Estimate</h2>
+        <p>Snap a few pictures with your phone and text them to Nelson. He can usually give you a rough price from your photos before he comes out. Here's what helps most:</p>
+        <ol class="photo-tips">
+          <li><b>Stand in a corner and take an angled photo</b> so it shows two walls at once. For the outside, stand at a corner of the house so it shows two sides.</li>
+          <li><b>Take one close-up of any problem spots</b>, like peeling paint, stains, cracks or damaged trim.</li>
+          <li><b>Add a short note:</b> your name, your town, and what you'd like painted.</li>
+        </ol>
+      </div>
+      <div class="photo-cta" data-reveal="right">
+        <a class="btn" href="sms:+12406765016?body=Hi%20Nelson%2C%20here%20are%20some%20photos%20for%20a%20free%20estimate.">💬 Text Photos to 240-676-5016</a>
+        <small>On a computer? Use the <a href="#contact">estimate form</a> or call <a href="tel:+12406765016">240-676-5016</a>.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="head"><div data-reveal><div class="eyebrow">Questions?</div><h2>Frequently Asked Questions</h2></div></div>
+      <div class="faq">
+        <details data-reveal>
+          <summary>What services do you offer?</summary>
+          <p>Interior painting, exterior painting, trim, doors and accent walls, plus remodeling and handyman work.</p>
+        </details>
+        <details data-reveal>
+          <summary>Is the estimate really free?</summary>
+          <p>Yes. Estimates are free with no obligation.</p>
+        </details>
+        <details data-reveal>
+          <summary>How do I get an estimate?</summary>
+          <p>Fill out the <a href="#contact">estimate form</a>, <a href="book.html">book online</a>, or call <a href="tel:+12406765016">240-676-5016</a>. Nelson will call or text you to set up a visit, then give you a clear, honest price for your project.</p>
+        </details>
+        <details data-reveal>
+          <summary>Can you help me pick colors?</summary>
+          <p>Yes. Choose <a href="book.html?project=Color%20Help">Color Help</a> when you book and let us know what you're thinking.</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you only paint homes?</summary>
+          <p>No. Along with homes, we've painted offices and rental properties.</p>
+        </details>
+        <details data-reveal>
+          <summary>What area do you serve?</summary>
+          <p>Myrtle Beach, North Myrtle Beach, Surfside Beach, Conway, Carolina Forest, Socastee, Murrells Inlet, Pawleys Island, Little River and Longs.</p>
+        </details>
+        <details data-reveal>
+          <summary>Can you give me a price from a photo?</summary>
+          <p>Usually, yes. <a href="#photo-estimate">Text Nelson a few photos</a> and he can give you a rough price before he comes out to see the job.</p>
+        </details>
+        <details data-reveal>
+          <summary>How long have you been painting?</summary>
+          <p>Nelson has 30 years of painting experience.</p>
+        </details>
+        <details data-reveal>
+          <summary>What paint do you use?</summary>
+          <p>We use Sherwin-Williams paint on most jobs.</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you move furniture, or should I?</summary>
+          <p>We move it. We also cover floors, tape off trim and fixtures, and clean up at the end of every day. See <a href="#prep">how we prep and protect your home</a>.</p>
+        </details>
+        <details data-reveal>
+          <summary>How do I pay?</summary>
+          <p>A 50% deposit to get on the schedule, and the rest when the job is complete. We take cash or check.</p>
+        </details>
+        <details data-reveal>
+          <summary>Do you paint vacation rentals?</summary>
+          <p>Yes. We can paint vacation rentals between guest stays.</p>
+        </details>
+        <!-- TODO Nelson (skipped 12/4): cost factors + typical job length, warranty, licensed/insured. -->
+      </div>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap">
+      <div class="head"><div data-reveal><div class="eyebrow">Area Serving</div><h2>Towns We Serve</h2></div>
+        <p data-reveal>Proudly painting homes and businesses across the Grand Strand.</p></div>
+      <ul class="towns">
+        <li>Myrtle Beach</li><li>North Myrtle Beach</li><li>Surfside Beach</li><li>Conway</li><li>Carolina Forest</li>
+        <li>Socastee</li><li>Murrells Inlet</li><li>Pawleys Island</li><li>Little River</li><li>Longs</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="contact">
     <div class="wrap">
       <div class="head">
         <div data-reveal="left"><div class="eyebrow">Ready for a Fresh Look?</div><h2>Get Your Free Estimate</h2>
           <p>Let's bring your vision to life. Fill out the form or call today for a free, no-obligation estimate.</p></div>
-        <div data-reveal="right"><a class="cta-phone" href="tel:+12406765016">📞 240-676-5016</a><p id="area">Serving Myrtle Beach &amp; the Grand Strand area</p></div>
+        <div data-reveal="right"><a class="cta-phone" href="tel:+12406765016">📞 240-676-5016</a><p>Serving Myrtle Beach &amp; the Grand Strand area</p></div>
       </div>
             <form id="estimate" data-reveal action="https://formsubmit.co/nelson.santos.painting@gmail.com" method="POST">
         <label>Name<input name="name" required autocomplete="name"></label>
@@ -149,8 +301,9 @@
 <footer>
   <div class="wrap foot">
     <a href="#home" class="logo"><img src="images/logo-white.png" alt="Nelson's Painting" style="height:70px;width:auto"></a>
-    <nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a href="book.html">Book Now</a></nav>
+    <nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="book.html">Book Now</a></nav>
     <div><b>Follow our family business</b><small>Quality work. Reliable service.<br>Your vision, our mission.</small></div>
+    <!-- TODO Nelson: add Facebook / Instagram / Google Business links under "Follow our family business" (none are on the site yet). -->
   </div>
 </footer>
 
