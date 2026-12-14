@@ -96,5 +96,6 @@
 const want = new URLSearchParams(location.search).get('project');
 if (want) { const sel = document.getElementById('project'); [...sel.options].forEach(o => { if (o.text === want) sel.value = o.text; }); }
 </script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function')gtag('event','phone_click',{link_url:a.href});});</script>
 </body>
 </html>
